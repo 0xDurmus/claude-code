@@ -10,3 +10,11 @@ Our security program is managed on HackerOne and we ask that any validated vulne
 ## Anthropic Bug Bounty
 
 Our Bug Bounty Program Guidelines are defined on our [HackerOne program page](https://hackerone.com/anthropic).
+
+## Bu fork hakkında (0xDurmus/claude-code)
+
+Bu depo [anthropics/claude-code](https://github.com/anthropics/claude-code) deposunun bir fork'udur.
+
+- Claude Code'un kendisindeki güvenlik açıklarını yukarıdaki HackerOne formu üzerinden Anthropic'e bildirin.
+- Yalnızca bu fork'a ait sorunları (ör. bu depoya eklenen dosyalar, sızmış bir anahtar veya token) GitHub'daki **Security → Report a vulnerability** sayfasından ya da depo sahibine özel olarak bildirin. Lütfen herkese açık issue açmayın.
+- Bu depoya hiçbir zaman API anahtarı, token, parola veya özel anahtar commit etmeyin. Yanlışlıkla commit edilirse önce anahtarı iptal edip yenileyin, sonra geçmişten temizleyin.
