@@ -1,2 +1,17 @@
 .DS_Store
 
+
+# Gizli bilgiler ve yerel ayarlar (yanlışlıkla commit edilmesin)
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+id_rsa*
+id_ed25519*
+credentials.json
+.claude/settings.local.json
+.npmrc
+node_modules/
